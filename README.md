@@ -39,7 +39,7 @@ Edit the HTML files directly in GitHub using the pencil button, then commit. Git
 
 | File | What to edit |
 | --- | --- |
-| `index.html` | Biography, quote, education, contact details, profile links |
+| `index.html` | Biography, quote, scrollable announcements, education, contact details, profile links |
 | `research.html` | Publications, working preprints, thesis, research interests |
 | `projects.html` | Project descriptions, figures, paper and code links |
 | `teaching.html` | Courses, course links, and mentorship |
@@ -53,6 +53,10 @@ Edit the HTML files directly in GitHub using the pencil button, then commit. Git
 In `research.html`, copy an existing `<article class="paper" ...>…</article>` into the appropriate section. Update the title, URL, authors, year, venue, and `data-topics` values. Supported filter values are `generative`, `privacy`, `statistics`, and `reinforcement`; use spaces for multiple topics. The paper counts update automatically. Search and topic filters are available inside “Search and filter publications”; the full list is shown by default. Papers remain readable with JavaScript disabled.
 
 The year labels and acceptance descriptions were retained from the original research page; a preprint year may differ from its conference year.
+
+### Update announcements
+
+The home-page announcements appear below the profile icons in a keyboard-accessible scrollable region. Edit the `<ul class="announcements-list">` in `index.html`; each `<li>` contains a year and a short item with optional links. Add newer items at the top. Use only the date precision supported by the source; the initial items use years because the CV does not give announcement dates. When printed, the complete list is shown without a scroll box.
 
 ### Update your CV or portrait
 
@@ -84,6 +88,8 @@ Content and external link destinations were migrated from the four pages of the 
 - https://sites.google.com/umich.edu/saptarshi-roys-home-page/teaching-and-mentorship
 
 The BAL portrait and six research figures came from the owner’s supplied local files. The GitHub icon was saved locally from the original Google Site. Google Scholar and LinkedIn use locally stored SVG logos from Simple Icons 13.21.0; the CV link uses a simple document icon. Google redirect wrappers were replaced with their original destination URLs. Minor spelling, punctuation, and biography tense changes improve readability; author names, research content, course information, and links were preserved. The site uses system fonts and no third-party scripts, tracking, or build dependencies.
+
+Announcements, grants, awards, and the updated teaching and mentorship details were reconciled against the owner’s current `CV/cv_sapta.tex` on **28 November 2026**. The CV contains additional MBZUAI and Michigan mentees beyond those listed on the original Google Site; these have been added while preserving existing profile and research links.
 
 ### Profile icon sources
 

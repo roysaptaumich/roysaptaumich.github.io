@@ -49,6 +49,16 @@ p { margin: 0 0 1rem; }
 .profile-link:hover { background: #e6e0dc; }
 .profile-link img { width: 32px; height: 32px; object-fit: contain; }
 .profile-link--github img { padding: 3px; background: #5f6368; border-radius: 50%; }
+.announcements { margin-top: 2rem; }
+.announcements h2 { font-size: 1.5rem; margin-bottom: .35rem; }
+.announcements-intro { margin-bottom: .7rem; color: var(--muted); font-size: .9rem; }
+.announcements-scroll { max-height: 24rem; overflow-y: auto; border-block: 1px solid var(--line); border-left: 3px solid var(--accent); padding: .15rem .9rem; scrollbar-gutter: stable; scrollbar-color: #91877f var(--paper); }
+.announcements-scroll:focus-visible { outline: 3px solid #785700; outline-offset: 4px; }
+.announcements-list { list-style: none; padding: 0; margin: 0; }
+.announcements-list li { padding: .8rem 0; }
+.announcements-list li + li { border-top: 1px solid var(--line); }
+.announcement-year { display: block; color: var(--muted); font-size: .875rem; margin-bottom: .25rem; }
+.announcements-list p { font-size: 1rem; line-height: 1.6; margin: 0; }
 .home-content { min-width: 0; }
 .home-content section + section { margin-top: 1.35rem; }
 .recruiting { color: #0000d0; margin-top: 1rem; }
@@ -96,7 +106,7 @@ p { margin: 0 0 1rem; }
 .course h3 { font-size: 1rem; font-weight: 600; line-height: 1.6; margin: 0; }
 .course p { margin: 0; font-size: 1rem; }
 .mentee { margin-top: 1.5rem; }
-.mentee h3 { font-size: 1.1rem; font-weight: 600; }
+.mentee h4 { font-size: 1.1rem; font-weight: 600; margin: 0 0 .5rem; }
 .mentee p { margin-bottom: .5rem; }
 .teaching-cta { margin-top: 2rem; color: #0000d0; }
 .teaching-cta h3 { font-weight: 600; }
@@ -135,5 +145,7 @@ p { margin: 0 0 1rem; }
   .home-heading { padding: 1rem 0 2rem; }
   .home-layout { grid-template-columns: 180px minmax(0, 1fr); gap: 2rem; }
   .paper, .project, .course { break-inside: avoid; }
+  .announcements-scroll { max-height: none; overflow: visible; scrollbar-gutter: auto; }
+  .announcements-list li { break-inside: avoid; }
   [data-paper][hidden], [data-paper-group][hidden] { display: block !important; }
 }
