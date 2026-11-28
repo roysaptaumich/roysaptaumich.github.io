@@ -105,6 +105,8 @@ The BAL portrait and six research figures came from the owner’s supplied local
 
 Announcements, grants, awards, and the updated teaching and mentorship details were reconciled against the owner’s current `CV/cv_sapta.tex` on **28 November 2026**. The CV contains additional MBZUAI and Michigan mentees beyond those listed on the original Google Site; these have been added while preserving existing profile and research links.
 
+The project portfolio was extended on **29 November 2026** with *Low-Dimensional Adaptation of Rectified Flow* (NeurIPS 2026), placed first among the selected projects. Its summary, paper link, and code link come from the [arXiv paper](https://arxiv.org/abs/2601.15500). The original RF/STOC-RF trajectory comparison is Figure 1 from [version 5](https://arxiv.org/html/2601.15500v5#S2.F1), saved locally as `assets/images/low-dimensional-rf.png` under the paper's [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/). Figure credit: Saptarshi Roy, Alessandro Rinaldo, and Purnamrita Sarkar; the figure is reproduced unchanged.
+
 ### Profile icon sources
 
 - Google Scholar: https://github.com/simple-icons/simple-icons/blob/13.21.0/icons/googlescholar.svg
