@@ -56,7 +56,7 @@ The year labels and acceptance descriptions were retained from the original rese
 
 ### Update announcements
 
-The home-page announcements appear below the profile icons in a keyboard-accessible scrollable region. Edit the `<ul class="announcements-list">` in `index.html`; each `<li>` contains a `<time>` element and a short item with optional links. Display dates as `Nov/2026` and use `datetime="2026-11"` for the machine-readable month. Add newer items at the top. Date acceptances by their notification month and awards by their award/recognition month, rather than the conference month. See the source notes below before changing dates. When printed, the complete list is shown without a scroll box.
+The home-page announcements appear below the profile icons in a keyboard-accessible scrollable region. Edit the `<ul class="announcements-list">` in `index.html`; each `<li>` contains a `<time>` element and a short item with optional links. Display dates as `November, 2026` and use `datetime="2026-11"` for the machine-readable month. Add newer items at the top. Date acceptances by their notification month and awards by their award/recognition month, rather than the conference month. See the source notes below before changing dates. When printed, the complete list is shown without a scroll box.
 
 ### Announcement date sources
 
@@ -64,11 +64,11 @@ Month/year labels were updated on **29 November 2026**. The owner supplied Novem
 
 | Announcement | Month | Basis |
 | --- | --- | --- |
-| NeurIPS acceptance | Sep/2026 | [Official dates](https://neurips.cc/Conferences/2026/Dates): paper author notifications on 24 September. |
-| STAI-X acceptance | Jun/2026 | [Official conference announcements](https://statsupai.org/STAIX2026/index.html): paper/poster acceptances announced on 12 June. |
-| ICML Silver Reviewer | May/2026 | Recognition month inferred from the [ICML recognition announcement](https://www.linkedin.com/posts/sebastiano-cultrera-di-montesano-35bb8b10a_icml-2026-volunteer-and-financial-aid-activity-7460661578590461954-C3hI) (recognition completed before the 18 May aid deadline), corroborated by [HKUST's primary award record](https://researchportal.hkust.edu.hk/en/prizes/icml-2026-silver-reviewer/). This is the shared recognition month, not a verified date of the owner's individual notification. [Official program committee](https://icml.cc/Conferences/2026/ProgramCommittee#silver). |
-| AISTATS acceptance | Jan/2026 | [Official dates](https://virtual.aistats.org/Conferences/2026/Dates): paper decision notifications on 22 January. |
-| JSM Data Challenge Expo award | Aug/2025 | [Official JSM dates](https://ww2.amstat.org/meetings/jsm/2025/guidelines.cfm): 2–7 August. The [UT Austin award report](https://stat.utexas.edu/news/features/sds-postdoctoral-fellows-receive-award-joint-statistical-meetings-jsm-2025) confirms the award was received at JSM; its September publication date is not the award date. |
+| NeurIPS acceptance | September, 2026 | [Official dates](https://neurips.cc/Conferences/2026/Dates): paper author notifications on 24 September. |
+| STAI-X acceptance | June, 2026 | [Official conference announcements](https://statsupai.org/STAIX2026/index.html): paper/poster acceptances announced on 12 June. |
+| ICML Silver Reviewer | May, 2026 | Recognition month inferred from the [ICML recognition announcement](https://www.linkedin.com/posts/sebastiano-cultrera-di-montesano-35bb8b10a_icml-2026-volunteer-and-financial-aid-activity-7460661578590461954-C3hI) (recognition completed before the 18 May aid deadline), corroborated by [HKUST's primary award record](https://researchportal.hkust.edu.hk/en/prizes/icml-2026-silver-reviewer/). This is the shared recognition month, not a verified date of the owner's individual notification. [Official program committee](https://icml.cc/Conferences/2026/ProgramCommittee#silver). |
+| AISTATS acceptance | January, 2026 | [Official dates](https://virtual.aistats.org/Conferences/2026/Dates): paper decision notifications on 22 January. |
+| JSM Data Challenge Expo award | August, 2025 | [Official JSM dates](https://ww2.amstat.org/meetings/jsm/2025/guidelines.cfm): 2–7 August. The [UT Austin award report](https://stat.utexas.edu/news/features/sds-postdoctoral-fellows-receive-award-joint-statistical-meetings-jsm-2025) confirms the award was received at JSM; its September publication date is not the award date. |
 
 Acceptance months use each conference's published notification schedule; individual decision emails have not been inspected.
 
