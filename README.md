@@ -6,7 +6,7 @@ https://roysaptaumich.github.io/
 
 This is the intended address. The repository is being prepared privately, with GitHub Pages disabled. Uploading the files alone does not publish the website.
 
-The simplified design follows the original Google Site: a pale warm-gray background, dark underlined links, yellow navigation accents, a centered name and quote, and a circular BAL portrait on the left beside stacked About Me, Research, Education, and Contact sections. The student recruitment paragraph sits in a transparent rounded rectangle with a neutral border and yellow accent; the contact section lists the MBZUAI email address. The other pages use simple academic lists and the same colors. It preserves the biography, research, project portfolio, teaching, mentorship, and original external links.
+The simplified design follows the original Google Site: a pale warm-gray background, dark underlined links, yellow navigation accents, a centered name and quote, and a circular BAL portrait on the left beside stacked About Me, Research, Education, and Contact sections. The student recruitment paragraph sits in a translucent rounded rectangle with a soft golden sheen, subtle edge highlights, and a faint raised shadow, matching the announcements panel; the contact section lists the MBZUAI email address. The other pages use simple academic lists and the same colors. It preserves the biography, research, project portfolio, teaching, mentorship, and original external links.
 
 ## Preview
 
