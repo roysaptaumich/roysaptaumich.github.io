@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Projects | Saptarshi Roy</title>
+  <meta name="description" content="Selected research projects in rectified flow, Fourier analysis, differential privacy, bandits, and robust inference, with papers and source code.">
+  <meta name="theme-color" content="#f5f2f0">
+  <link rel="canonical" href="https://roysaptaumich.github.io/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Saptarshi Roy">
+  <meta property="og:description" content="Selected research projects in rectified flow, Fourier analysis, differential privacy, bandits, and robust inference, with papers and source code.">
+  <meta property="og:url" content="https://roysaptaumich.github.io/projects.html">
+  <meta property="og:image" content="https://roysaptaumich.github.io/assets/images/saptarshi-roy.jpg">
+  <meta property="og:image:alt" content="Portrait of Saptarshi Roy">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/main.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Saptarshi Roy, home">Saptarshi Roy’s homepage</a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="projects.html" aria-current="page">Project Portfolio</a><a href="teaching.html">Teaching and Mentorship</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap"><div class="page-heading"><h1>Selected Projects</h1></div><div class="page-body">
+  <article class="project">
+    <figure class="project-figure"><img src="assets/images/rectified-flow.png" alt="Original research figure comparing the behavior of rectified flow models" width="415" height="170" loading="lazy"></figure>
+    <div><div class="project-venue">AISTATS 2026</div><h2>Understanding the geometry of flow-based generative models</h2><p>This project introduces a new straightness parameter for flow-matching and rectified flow generative models that characterizes generated image quality. We obtain a novel bound on the Wasserstein convergence rate and test it through extensive simulations on synthetic and real data.</p><div class="project-links"><a href="https://arxiv.org/abs/2410.14949">Paper</a><a href="https://github.com/roysaptaumich/rectified-flow">Code on GitHub</a></div></div>
+  </article>
+  <article class="project">
+    <figure class="project-figure"><img src="assets/images/flight-patterns.png" alt="Fourier analysis of flight arrival and departure patterns at US airports" width="755" height="212" loading="lazy"></figure>
+    <div><div class="project-venue">JSM Data Expo Award 2025 · Professional division</div><h2>Understanding flight patterns through Fourier analysis</h2><p>We propose a statistical method to identify flight patterns at major US airports using the Fourier spectral density of arrivals and departures. The entropy of the spectral distribution helps identify the frequency structure of schedules and predict whether an airport is a hub for a particular airline.</p><div class="project-links"><a href="https://github.com/huizezhang-sherry/jsm-flight-2025">Code on GitHub</a><a href="https://stat.utexas.edu/news/features/sds-postdoctoral-fellows-receive-award-joint-statistical-meetings-jsm-2025">Award news</a></div></div>
+  </article>
+  <article class="project">
+    <figure class="project-figure"><img src="assets/images/fliphat.png" alt="Original performance comparison for the FLIPHAT private bandit algorithm" width="710" height="464" loading="lazy"></figure>
+    <div><div class="project-venue">AISTATS 2025</div><h2>Privatizing linear bandits using hard thresholding</h2><p>FLIPHAT is a private algorithm for sparse linear bandits that achieves optimal performance under privacy in the high-dimensional sparse setting. It combines a privatized version of hard thresholding with a forgetting step within each episode to achieve an optimal privacy guarantee.</p><div class="project-links"><a href="https://openreview.net/attachment?id=suKXusb4MS&amp;name=pdf">Paper</a><a href="https://github.com/sunritc/FLIPHAT">Code on GitHub</a></div></div>
+  </article>
+  <article class="project">
+    <figure class="project-figure"><img src="assets/images/private-selection.png" alt="Original DP-BSS feature selection performance figure" width="438" height="328" loading="lazy"></figure>
+    <div><div class="project-venue">NeurIPS 2024</div><h2>Private feature selection using MCMC</h2><p>DP-BSS is an MCMC-based private feature selection algorithm for sparse linear regression. It provably achieves computational efficiency over other private feature selection algorithms, with more than 90% F1 score in the reported experiments.</p><div class="project-links"><a href="https://papers.nips.cc/paper_files/paper/2024/hash/40889e2aedb47e64d42dd8b8de2fab4e-Abstract-Conference.html">Paper</a><a href="https://github.com/roysaptaumich/DP-BSS">Code on GitHub</a></div></div>
+  </article>
+  <article class="project">
+    <figure class="project-figure"><img src="assets/images/thompson-sampling.png" alt="Original Gravier data classification results for Thompson sampling" width="575" height="373" loading="lazy"></figure>
+    <div><div class="project-venue">ICML 2023</div><h2>Thompson sampling in reinforcement learning</h2><p>A Variational Bayes Thompson sampling algorithm for sparse, high-dimensional linear contextual bandits that learns and exploits the hidden sparsity of the context. VBTS achieves 82% accuracy on the Gravier data set for online classification.</p><div class="project-links"><a href="https://proceedings.mlr.press/v202/chakraborty23b/chakraborty23b.pdf">Paper</a><a href="https://github.com/roysaptaumich/HD-bandit-codes">Code on GitHub</a></div></div>
+  </article>
+  <article class="project">
+    <figure class="project-figure"><img src="assets/images/robust-inference.png" alt="Original comparison of robust parameter inference methods" width="522" height="357" loading="lazy"></figure>
+    <div><div class="project-venue">Journal of Mathematics and Statistics · 2019</div><h2>Robust inference using new divergence</h2><p>A divergence-based algorithm for robust parameter inference in the presence of outliers. The method uses a Bregman-divergence approach to optimize a weighted likelihood-type loss, reducing the effect of outliers and improving mean squared error in the reported comparisons.</p><div class="project-links"><a href="https://thescipub.com/pdf/jmssp.2019.333.353.pdf">Paper</a></div></div>
+  </article>
+</div></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>&copy; 2026 Saptarshi Roy · MBZUAI, Abu Dhabi</p>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="mailto:Saptarshi.Roy@mbzuai.ac.ae">Email</a>
+      <a href="https://sites.google.com/umich.edu/saptarshi-roys-home-page/home">Original website</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
