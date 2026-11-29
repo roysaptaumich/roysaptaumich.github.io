@@ -10,7 +10,7 @@ The simplified design follows the original Google Site: a pale warm-gray backgro
 
 ## Preview
 
-Open `index.html` in a browser. All four pages work directly from disk, with no installation or build step.
+Open `index.html` in a browser. All five pages work directly from disk, with no installation or build step.
 
 For an HTTP preview, run this command **inside this folder**, then visit http://localhost:8000:
 
@@ -42,6 +42,7 @@ Edit the HTML files directly in GitHub using the pencil button, then commit. Git
 | `index.html` | Biography, quote, scrollable announcements, education, contact details, profile links |
 | `research.html` | Publications, working preprints, thesis, research interests |
 | `projects.html` | Project descriptions, figures, paper and code links |
+| `people.html` | Master’s students and research engineers |
 | `teaching.html` | Courses, course links, and mentorship |
 | `assets/styles.css` | Colors, typography, spacing, responsive layout |
 | `assets/main.js` | Publication search and topic filters |
@@ -80,7 +81,7 @@ The displayed portrait comes from `pic_Saptarshi_Roy/BAL_4218_Original.JPG` in t
 
 ### If the site address changes
 
-The navigation, images, scripts, and styles use relative paths. Update the absolute canonical and Open Graph URLs in all four HTML files, plus `robots.txt` and `sitemap.xml`, if the final site address differs from the one above.
+The navigation, images, scripts, and styles use relative paths. Update the absolute canonical and Open Graph URLs in all five HTML files, plus `robots.txt` and `sitemap.xml`, if the final site address differs from the one above.
 
 ## Checks
 
