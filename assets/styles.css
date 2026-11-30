@@ -51,7 +51,7 @@ p { margin: 0 0 1rem; }
 .profile-link--github img { padding: 3px; background: #5f6368; border-radius: 50%; }
 .announcements { margin-top: 2rem; }
 .announcements h2 { font-size: 1.5rem; margin-bottom: .35rem; }
-.sidebar-email { margin: 1rem 0 0; font-size: .875rem; overflow-wrap: anywhere; }
+.sidebar-email { margin: 1.5rem 0 0; font-size: .875rem; overflow-wrap: anywhere; }
 .announcements-intro { margin-bottom: .7rem; color: var(--muted); font-size: .9rem; }
 .recruiting, .announcements-scroll {
   border: 1px solid rgba(178, 139, 53, .38);
