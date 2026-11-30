@@ -82,11 +82,11 @@ p { margin: 0 0 1rem; }
 .education-list { list-style-type: square; margin: .3rem 0 0; padding-left: 1.25rem; }
 .education-list li { margin-bottom: .35rem; }
 .awards-list { list-style: none; margin: .3rem 0 0; padding: 0; }
-.awards-list li { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: .85rem; padding: .75rem 0; }
-.awards-list li + li { border-top: 1px solid rgba(178, 139, 53, .25); }
-.awards-list time { color: var(--muted); font-size: 1rem; }
-.awards-list strong { display: block; font-size: 1rem; font-weight: 600; }
-.awards-list span { display: block; color: var(--muted); font-size: .9375rem; }
+.awards-list li { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline; gap: .65rem; padding: .3rem 0; font-size: 1rem; line-height: 1.5; }
+.awards-list time { padding: .1rem .5rem; border: 1px solid #d4b56c; border-radius: .4rem; background: linear-gradient(180deg, #fff9e7 0%, #f8e8b7 48%, #eed393 51%, #fae9b8 100%); box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgba(108, 82, 30, .1); color: #624b1c; font-size: .875rem; font-weight: 600; white-space: nowrap; }
+.awards-list strong { font-weight: 600; }
+.awards-list span { color: var(--muted); }
+.awards-list span::before { content: ', '; }
 .contact-emails { overflow-wrap: anywhere; }
 .page-heading { padding: 3rem 0; text-align: center; }
 .page-body { padding-bottom: 3rem; }
